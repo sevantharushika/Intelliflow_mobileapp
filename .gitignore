@@ -1,0 +1,135 @@
+# ============================================================
+# Flutter / Dart
+# ============================================================
+
+.dart_tool/
+.packages
+.pub/
+.pub-cache/
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
+
+# Flutter generated build output
+build/
+
+
+# ============================================================
+# Android
+# ============================================================
+
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.cxx/
+android/.kotlin/
+
+# Firebase Android configuration
+android/app/google-services.json
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+
+# Keep Gradle wrapper tracked:
+# android/gradlew
+# android/gradlew.bat
+# android/gradle/wrapper/gradle-wrapper.jar
+# android/gradle/wrapper/gradle-wrapper.properties
+
+
+# ============================================================
+# iOS
+# ============================================================
+
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/ephemeral/
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+
+# Xcode user-specific files
+**/xcuserdata/
+*.xcuserstate
+
+
+# ============================================================
+# macOS
+# ============================================================
+
+macos/Pods/
+macos/.symlinks/
+macos/Flutter/ephemeral/
+
+# Generated plugin registration
+macos/Flutter/GeneratedPluginRegistrant.swift
+
+
+# ============================================================
+# Linux
+# ============================================================
+
+linux/flutter/ephemeral/
+
+
+# ============================================================
+# Windows
+# ============================================================
+
+windows/flutter/ephemeral/
+
+
+# ============================================================
+# IDE / Editor
+# ============================================================
+
+.vscode/
+.idea/
+*.iml
+
+
+# ============================================================
+# Environment files / secrets
+# ============================================================
+
+.env
+.env.*
+!.env.example
+
+
+# ============================================================
+# Private signing keys
+# ============================================================
+
+*.jks
+*.keystore
+*.p12
+*.pem
+key.properties
+
+
+# ============================================================
+# Firebase Admin / Service Account Credentials
+# ============================================================
+
+service-account.json
+*-service-account.json
+firebase-adminsdk-*.json
+
+
+# ============================================================
+# Generated Reports / Temporary Files
+# ============================================================
+
+**/build/reports/
+*.log
+
+
+# ============================================================
+# OS Generated Files
+# ============================================================
+
+.DS_Store
+Thumbs.db
+desktop.ini

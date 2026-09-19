@@ -1,0 +1,13 @@
+# Android build/cache files
+/.gradle/
+/captures/
+/local.properties
+.cxx/
+
+# Generated Java registration
+GeneratedPluginRegistrant.java
+
+# Signing credentials
+key.properties
+**/*.keystore
+**/*.jks

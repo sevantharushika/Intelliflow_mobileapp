@@ -1,0 +1,87 @@
+name: iv_drop_monitor
+description: "Intelliflow smart IV drop monitoring application."
+
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Real-time graphs
+  fl_chart: ^1.2.0
+
+  # Firebase
+  firebase_core: ^3.15.0
+  firebase_database: ^11.3.0
+
+  # Video splash screen
+  video_player: ^2.13.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+  flutter_native_splash: ^2.4.6
+
+# =====================================================
+# APP LAUNCHER ICON
+# =====================================================
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+
+  image_path: "assets/icon1.png"
+
+  remove_alpha_ios: true
+
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/icon1.png"
+
+# =====================================================
+# NATIVE SPLASH SCREEN
+# =====================================================
+#
+# This static splash appears while Flutter is starting.
+# After Flutter starts, splash_screen.dart plays intro.mp4.
+#
+# Native splash screens cannot play videos.
+
+flutter_native_splash:
+  color: "#F1F4FA"
+  image: "assets/icon1.png"
+
+  android: true
+  ios: true
+  web: false
+
+  fullscreen: true
+
+  android_gravity: center
+  ios_content_mode: center
+
+  android_12:
+    color: "#F1F4FA"
+    image: "assets/icon1.png"
+    icon_background_color: "#F1F4FA"
+
+# =====================================================
+# FLUTTER
+# =====================================================
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/icon1.png
+    - assets/videos/intro.mp4
+    - assets/images/splash_fallback.jpg
