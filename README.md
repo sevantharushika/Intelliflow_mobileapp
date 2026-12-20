@@ -83,15 +83,6 @@ The architecture represents the intended system concept. Actual hardware communi
 <img width="311" height="677" alt="image" src="https://github.com/user-attachments/assets/aed9c8da-fe90-45c1-9d12-762d03310fef" />
 
 
-Example:
-
-<p align="center">
-  <img src="assets/screenshots/home.png" width="250">
-  <img src="assets/screenshots/monitoring.png" width="250">
-</p>
-
--->
-
 ## Getting Started
 
 Follow these instructions to run the Flutter application locally.
